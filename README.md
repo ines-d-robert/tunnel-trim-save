@@ -1,0 +1,1 @@
+Zero-dependency Lua helper for Neovim that trims trailing whitespace on SSH tunnel config files passed by path and logs key=value stats.
